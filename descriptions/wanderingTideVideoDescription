@@ -1,0 +1,82 @@
+Celestia's final line of defense, the Matrix of Eternally Transcendent Algorithms (META), will leverage a diverse array of wide-reaching attacks, as well as numerous trials that involve element restrictions and concerning damage output checks. Practice and learning what you're dealing with will be exceptionally helpful here, and even then, you will need sound execution and awareness of what's going on to have every success here.
+
+Ensure that Cryo and/or Anemo are in your party before you start, as one section of the fight outright requires at least one of these elements (and will progress more smoothly if you have both). Having access to at least one character with element-infused Normal Attacks will also make one attack consistently easier to work through.
+
+
+In its normal mode, the META uses magical and physical attacks at varied ranges, and many give you little time to react. Learning the tells and ranges of the META will be vital if you hope to evade.
+
+When the META is in its normal mode, light beams will periodically fall, dealing minor damage if they hit you. Some light beams will be aimed at your position deliberately. These are mostly an inconvenience, but their damage can add up if ignored, so try to dash out of the target zone when you can.
+
+If the META builds up light energy around its center, it will send a barrage of light projectiles that will converge on your position after a brief delay. Time a dash to the projectiles converging on you, and they'll all hit the ground instead of you.
+
+If the META forms a straight ray of light in front of it that's aimed at you, it will soon fire an aimed laser at you. This is swiftly followed by the META trying to create a light prism on top of you, also aimed. Use timed dashes to avoid both of these - the light prism always comes afterward and has almost no physical tell to react to, so be ready for it. The light prism also hits right next to the META despite the visuals for the attack, so ensure you dash even in melee distance.
+
+If the META gathers light to its hand, it can send a line of light squares along the ground, aimed at you. Get to the side of these squares to be safe - the squares form rather quickly, so use the META's animation as an early warning to start running.
+
+If the META utters "photonic desolation" while raising a glowing hand upwards, a fixed grid of nine light squares will appear around the META; the META will always be in the center of the central square. Use your proximity to the META to space yourself away from the central square and get in the gaps in the grid. The squares will linger for a couple of seconds afterwards, but do reduced damage during this time - either attack with enough reach to hit the META from the gaps in the grid, or approach for a direct attack if you don't mind taking a little harm.
+
+If the META raises an arm and projects a sword, it will perform a three-strike melee chain consisting of two sideways sword slashes, followed by a lance dropped on your position. The sword slashes will send light beam arcs along where the tip of the sword struck, and the lance explodes in a wide area of effect. Dash in time with the sword slashes, staying close to the META so the light beams are away from you. Afterwards, dash towards the lance as it falls to avoid the lance and its explosion. Keep an eye on what Bursts you have available - the two-dash limit can be reached here if you happened to dash toward the META as this attack started, and you might need to improvise how to dodge in those cases.
+
+If the META expands a wide circle of light around itself, it will perform a vast area explosion around itself. This explosion is performed swiftly enough that running out of range often isn't viable, but the explosion can be avoided with a single timed dash. Ensure you take some time to learn the timing for evading this (or countering it with a Burst), as this explosion is very troublesome to deal with in any other way (and running away would cripple your chances to counterattack).
+
+If the META deploys three symbols around itself, it will begin to spin them and fire sustained laser beams from them for several seconds. Rotating along with the laser beams works, but won't always be possible due to some scenarios where the META may be against a wall. Alternatively, dashing under a laser beam will keep you safe, but this can be a bit strict - you may end up taking a single hit if you dash too early or take too shallow of a dash angle and don't fully clear the beam. Once the META is done firing, it retracts its symbols and will perform a circular light explosion with a longer charge time. You have enough time to run out of range of this one, and using a Burst built up from attacking during the spinning lasers can also get you through if you aren't comfortable with dash timing here.
+
+If the META teleports to the center of the arena, it will gain massive resistances and create four Spatial Rifts in the corners of the arena. Each Spatial Rift can be used to rapidly transport yourself to the next corner of the arena, moving counterclockwise. Once all the Rifts have appeared, Rifts will begin unleashing spatial shockwaves along the ground, and you must use the Rifts to elevate yourself over the shockwaves. Look for a Rift to glow white, as this is going to be the starting point of the next shockwave. Be ready to use the Rifts up to four times at the start of the pattern (in the worst case where the Rift you started next to is the Rift the first shockwave is coming from); take preemptive action so you can make the full rotation in time. After the shockwaves complete, the META will then unleash a vast circular explosion around itself and return to normal - this doesn't require any action from you, but don't get distracted from the light beams. You can often expect the META to then teleport right next to you to resume its normal attacks.
+
+If the META teleports high into the air, it will begin executing Heavenly Light of Destruction, which will cause an instant kill if not disrupted. Three Lumihedrons will appear, and you are on a time limit to use elemental attacks to break the Lumihedrons. Each broken Lumihedron will give your party some elemental energy, so Bursts can be used against the Lumihedrons if you're falling behind. While charging its attack, the META will fire off lines of telegraphed light beams at intervals that are roughly aimed at your position - try to route around them as you make your way between the Lumihedrons. Breaking all three Lumihedrons cancels the attack and forces the META to descend, dazed - any other Bursts you acquired from the energy given by the Lumihedrons can be spend on an excellent attacking opportunity here.
+
+
+Once the META reaches 50% health, it will enter its second phase. It is very important that you end this phase with as much elemental energy as possible for reasons we will discuss shortly.
+
+==========
+
+Bringing the META to 50% health will cause it to shift into its Trial phase, where it will begin utilizing Celestia's Life, Death, Time, and Space authorities to try and punish you. Failing a Trial's objective will cause the META to unleash an instant kill on the active character in a cutscene while also heavily damaging all other party members.
+
+However, it is worth noting that it is possible to bypass this instant kill should multiple Bursts be available. If you force the game to trigger a camera transition (e.g. one caused by a Burst ending) while the instant kill cutscene is happening, you will regain normal camera control, and by extension, control of your characters. Should you reach this state, you will have the ability to use a Burst in time with the instant kill nail, letting you avoid the instant kill (though the party still takes health damage). This may be worth remembering if certain Trials are causing issues, especially given the damage required to pass some of said Trials.
+
+
+Trial 1: Life
+
+In the Trial of Life, you need to defeat all of the entities summoned by META within a hidden time limit. Do not be fooled by the fact that this time limit is only mentioned once the second wave of enemies is summoned - the time limit begins the moment the first entity appears, so do not tarry.
+
+The META will start by summoning a stationary Flower of Life. Attacking this lotus does not generate elemental particles, so you will need to rely on any Bursts you prepared in advance for additional damage output.
+
+This lotus poses little offensive threat. It will spin to fire off six light beams in a fixed spread around itself - simply dash inside the gaps in the beams to remain safe. The lotus can also fire a barrage of projectiles that will then converge on your position, but there's little adjustment to these projectiles once they fire - simply dash away from where you were standing.
+
+Once the Flower of Life is destroyed, five Creations of Life will appear - three use ranged attacks, and two use melee. All five Creations of Life must be brought down at the same time to clear the Trial of Life, and these Creations of Life will revive with full health if left dead for too long. Pursue the ranged Creations of Life and damage them in advance, then try to wipe out the melee Creations alongside a targeted ranged Creation before chasing the end of the phase. The melee Creations can be particularly disruptive, so make sure to monitor that your attacks complete. Chase the kill here to the very end - there's some leniency in the revive mechanic, and you'll still be credited with the clear if you can finish off any remaining Creations of Life if a Creation is still in its revival animation.
+
+
+Trial 2: Death
+
+In the Trial of Death, your health bar is replaced with a unique death bar that cannot be healed, and instead reduces by fixed amounts from certain attacks in the Trial of Death. This death bar is usually durable enough to not cause any significant trouble, but you may still want to dodge the major attacks the Trial of Death contains (especially to avoid disruption in your attacks).
+
+During the Trial of Death, shadowy explosions will periodically erupt from the ground. Several of these target your current position, and are the most dangerous attacks to you in the Trial of Death, so dash out of the way whenever it is viable if it does not cost you attacking time.
+
+The Trial of Death summons a Dendro Gnosis to the center of the arena, and numerous Creations of Death will assault it from every direction. Each Creation of Death has a fixed attack style, and will either shoot lasers at the Gnosis from a moderate distance or slash the Gnosis at close range. The game's statement that you need to protect the Gnosis for a time limit is a lie - instead, you must defeat enough Creations of Death to fully fill the meter over the Gnosis before the Gnosis is destroyed or the Trial lasts for too long.
+
+The Trial of Death is by far and away the biggest damage output check in this boss fight, as while Freezes and suction effects work on the Creations of Death, they disregard hitstun and are so numerous that disrupting all of them at once will be impossible. Try to capitalize on the melee Creations gathered around the Gnosis for vast area damage before trying to intercept the ranged Creations and any newly spawned Creations trying to close the distance to the Gnosis.
+
+If the Trial of Death's damage requirements are too overwhelming, note that it also offers the Gnosis' health as a visual indicator of when to try and use a Burst to break the instant kill's camera control, possibly giving you a way out if you built up Bursts off the Creations of Death. The health loss usually isn't a bother at this point, as even minor amounts of healing would be enough to almost guarantee safety in the remainder of the fight.
+
+
+Trial 3: Time
+
+In the Trial of Time, three sets of Time Particles will appear, containing 2, 2, and 3 Time Particles respectively. The third wave will typically place two of the three Time Particles next to each other. Cryo and Anemo attacks will damage these Particles, with enough of either destroying the Particle. In particular, Cryo attacks will freeze the Particles, and hitting a frozen Particle with Anemo destroys it instantly.
+
+The hourglass in the center of the arena displays a meter denoting your time limit for each set of Particles. This time limit resets after each set of Particles is cleared. You fail the Trial if you run out of time for any set of Particles.
+
+While you're trying to break the Particles, time-distorted zones will periodically appear. These explode and deal minor damage after a couple of seconds, and leave behind a field that slows down your movement speed. Try to route around these to guarantee your attacks can reach target Time Particles without issue.
+
+Ensure you have frequent enough Anemo and Cryo access here - element-infused Normal Attacks can be helpful, but aren't strictly necessary, as this run shows (the Anemo Traveler and Kaeya make it with just Elemental Skills, albeit with not a lot of leftover time).
+
+
+Trial 4: Space
+
+The Trial of Space warps your current character into a shooting minigame. Your active character's current health is used, so deploy the highest health character you have available in advance.
+
+You play a miniature version of Asteroids here, needing to destroy cube obstacles enough times to create a portal to escape. There are three main obstacles here: scattered single cubes, six-way spreads of cubes, and a cubic pinwheel. The single cubes are lowest priority, and should mostly be shot to get them out of the way or progress if nothing higher priority is on-screen. The six-way spread should be focused down to keep the screen clean and make lots of progress toward the portal - be wary of this spread when it spawns, though, as the game has no issue spawning it where you're standing. The pinwheel is top priority due the massive amount of space it takes up (and how subsequently distracting it is) - focus it down whenever it shows up.
+
+With a little practice, the Trial of Space should be trivial - barring a six-spread spawning under you, getting through the entire Trial of Space hitless isn't uncommon.
+
+
+Once the four Trials are finished (even if you failed some of them), the META will lose most of its remaining health and collapse while your party's Bursts are fully restored. Attack the META with everything you have to finish the battle off. Don't get complacent, as the META won't be dazed forever: if the META survives long enough, it will recover and perform its standard light circle AOE once. It will then transition the fight back to its normal mode, resuming its previous attacks.
